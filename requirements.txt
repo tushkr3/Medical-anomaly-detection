@@ -1,0 +1,27 @@
+# Medical Anomaly Detection - Dependencies
+# Core deep learning framework
+torch>=1.12.0
+torchvision>=0.13.0
+
+# Vision transformer and model utilities
+timm==0.3.2
+
+# Data processing and visualization
+numpy>=1.21.0
+pillow>=8.3.0
+matplotlib>=3.5.0
+scikit-learn>=1.0.0
+
+# Logging and monitoring
+tensorboard>=2.8.0
+tqdm>=4.62.0
+
+# Development and testing
+pytest>=6.2.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Optional: Medical image processing
+# nibabel>=3.2.0  # For NIfTI files
+# pydicom>=2.2.0  # For DICOM files
+# SimpleITK>=2.1.0  # For advanced medical image processing
